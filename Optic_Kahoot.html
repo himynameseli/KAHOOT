@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kahoot!</title>
+<style>
+  :root { --bar-bg: #111; --bar-fg: #fff; --accent: #8ab4ff; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #46178f; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .bar {
+    height: 36px; display: flex; align-items: center; justify-content: space-between;
+    padding: 0 12px; background: var(--bar-bg); color: var(--bar-fg); font-size: 13px;
+  }
+  .bar a { color: var(--accent); text-decoration: none; }
+  .bar a:hover { text-decoration: underline; }
+  iframe { display: block; width: 100%; height: calc(100% - 36px); border: 0; background: #fff; }
+  noscript { display: block; padding: 24px; color: #fff; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <span>Kahoot!</span>
+    <a href="https://clients-kahoot.x-network.lol" target="_blank" rel="noopener">Blank page? Open in a new tab ↗</a>
+  </div>
+  <iframe
+    src="https://clients-kahoot.x-network.lol"
+    title="Kahoot!"
+    allow="fullscreen; clipboard-read; clipboard-write"
+    referrerpolicy="no-referrer"></iframe>
+  <noscript>
+    JavaScript is required. <a href="https://clients-kahoot.x-network.lol" style="color:#8ab4ff">Open the site directly</a>.
+  </noscript>
+</body>
+</html>
